@@ -1,0 +1,54 @@
+✅ รายการ module ที่ต้องติดตั้งใหม่ (ฝั่ง Backend)
+
+**** Node V.20+ ****
+**** Prisma V.6 ****
+Core
+express → ตัว framework หลัก
+
+cors → เปิดให้ frontend cross-origin
+
+morgan → logger สำหรับ request
+
+dotenv → โหลดค่า .env
+
+Auth
+bcryptjs → hash password
+
+jsonwebtoken → สร้างและตรวจสอบ JWT
+
+Database (Prisma + MySQL)
+@prisma/client → Prisma Client สำหรับเชื่อม DB
+
+prisma (dev dependency) → CLI สำหรับ migrate/generate
+
+mysql2 → driver สำหรับ MySQL
+
+Dev tools
+nodemon (dev dependency) → auto restart server เวลาแก้โค้ด
+
+✅ รายการ module ที่ต้องติดตั้งใหม่ (ฝั่ง Frontend React + Vite)
+Core
+react
+
+react-dom
+
+vite
+
+Networking
+axios → เรียก API
+
+Routing
+react-router-dom → ใช้ทำหน้า Login/Register/Dashboard
+
+CMD ติดตั้ง (ฝั่ง Backend)
+npm install express cors morgan dotenv bcryptjs jsonwebtoken @prisma/client@6 mysql2
+npm install -D prisma nodemon
+npx prisma init
+
+
+CMD ติดตั้ง (ฝั่ง Frontend)
+npm install react react-dom vite axios react-router-dom
+npm install -D vite
+npx vite dev
+npx vite build
+npx vite preview  
