@@ -1,4 +1,5 @@
 import { Router } from 'express';
+
 import * as incomeController from '../controllers/income.controller.js';
 import { authMiddleware } from '../middlewares/auth.js';
 

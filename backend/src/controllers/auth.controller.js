@@ -1,6 +1,7 @@
 import bcrypt from 'bcryptjs';
-import jwt from 'jsonwebtoken';
 import { prisma } from '../db.js';
+
+import jwt from 'jsonwebtoken';
 
 export async function register(req, res, next) {
   try {
